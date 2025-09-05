@@ -1,0 +1,143 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: cornsilk;
+  color: #fff;
+  text-align: center;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+a {
+  color: #00ffff;
+  text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+  padding: 80px 20px;
+  background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+}
+
+.glow {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  color: #00ffff;
+  text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+  animation: flicker 2s infinite alternate;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.float {
+  width: 250px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* About Section */
+.about {
+  padding: 60px 20px;
+  background-color: #222;
+}
+
+.slide-in {
+  animation: slideIn 1s ease-out;
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 2s ease-in 1s forwards;
+}
+
+/* Showcase */
+.showcase {
+  padding: 60px 20px;
+  background-color: #333;
+}
+
+.bounce {
+  width: 200px;
+  animation: bounce 2s infinite;
+  margin-bottom: 20px;
+}
+
+/* Contact */
+.contact {
+  padding: 60px 20px;
+  background-color: #222;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #00ffff;
+  color: #000;
+  font-weight: bold;
+  border-radius: 25px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0cc;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  background-color: #000;
+  font-size: 0.9rem;
+}
+
+/* Animations */
+@keyframes flicker {
+  0% { opacity: 1; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
